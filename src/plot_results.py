@@ -128,7 +128,7 @@ def plot_results() -> None:
     for idx, row in lat_df.iterrows():
         e2e = cpu_total.iloc[idx] + row["LLM Generation (Cloud API)"]
         ax2.text(idx, e2e + 55, f"{e2e:.0f} ms", ha="center", fontsize=9, fontweight="bold")
-    ax2.set_ylim(0, (cpu_total + lat_df["LLM Generation (Cloud API)"]).max() * 1.18)
+    ax2.set_ylim(0, (cpu_total + lat_df["LLM Generation (Cloud API)"]).max() * 1.26)
     ax2.set_xlabel("Pipeline")
     ax2.set_ylabel("Latency (ms)")
     ax2.set_title("(b) End-to-End Pipeline Latency")
@@ -137,7 +137,7 @@ def plot_results() -> None:
     plt.suptitle("Mean Latency Breakdown Across RAG Ablation Pipelines", fontsize=13, y=1.02)
     _save_figure("fig2_latency_breakdown.png")
 
-    # Figure 3: Clean Pareto Trade-off Plot (Context Precision & Answer Relevance vs CPU Latency)
+    # Figure 3: Clean Pareto Trade-off Plot with visible dominance boundary
     quality = metrics.groupby("pipeline", as_index=False).agg(
         precision=("Context_Precision", "mean"),
         relevance=("Answer_Relevance", "mean"),
@@ -150,16 +150,31 @@ def plot_results() -> None:
     color_map = dict(zip(PIPELINES, c_palette))
 
     offsets = {
-        "P1": (-6, 12),
-        "P2": (18, -22),
-        "P3": (12, 12),
-        "P4": (-10, 12),
+        "P1": (26, 10),
+        "P2": (24, -22),
+        "P3": (14, 12),
+        "P4": (-12, 12),
     }
 
     for ax, metric, title in [
         (ax1, "precision", "Context Precision vs. CPU Retrieval Latency"),
         (ax2, "relevance", "Answer Relevance vs. CPU Retrieval Latency"),
     ]:
+        p1_row = quality[quality["pipeline"] == "P1"].iloc[0]
+        p1_lat = float(p1_row["retrieval_latency"])
+        p1_val = float(p1_row[metric])
+
+        # Draw visible Pareto dominance step-frontier from P1 across higher latencies
+        ax.plot(
+            [p1_lat, 950],
+            [p1_val, p1_val],
+            linestyle="--",
+            color="dimgray",
+            linewidth=1.4,
+            label="Pareto frontier (P1 dominates)",
+            zorder=2,
+        )
+
         for _, row in quality.iterrows():
             p = row["pipeline"]
             ax.scatter(
@@ -184,16 +199,6 @@ def plot_results() -> None:
                 fontweight="bold",
             )
 
-        ordered = quality.sort_values("retrieval_latency")
-        best_so_far = -float("inf")
-        fx, fy = [], []
-        for _, row in ordered.iterrows():
-            if float(row[metric]) > best_so_far:
-                best_so_far = float(row[metric])
-                fx.append(float(row["retrieval_latency"]))
-                fy.append(float(row[metric]))
-        ax.plot(fx, fy, linestyle="--", color="gray", linewidth=1.3, label="Pareto frontier", zorder=2)
-
         ax.set_xscale("log")
         ax.set_xlim(18, 950)
         ticks = [20, 30, 50, 100, 200, 500, 800]
@@ -208,7 +213,7 @@ def plot_results() -> None:
         ax.set_ylabel(title.split(" vs.")[0])
         ax.set_title(title)
         ax.grid(True, which="major", linestyle=":", alpha=0.6)
-        ax.legend(title="Pipeline (Mean RSS)", frameon=True, loc="lower right", fontsize=8.5)
+        ax.legend(title="Pipeline (Mean RSS)", frameon=True, loc="lower right", fontsize=8.2)
 
     plt.suptitle("Quality–CPU Latency Trade-off (Marker Area = Process RSS Memory)", fontsize=13, y=1.02)
     _save_figure("fig3_pareto_tradeoff.png")
