@@ -1,0 +1,1352 @@
+[
+  {
+    "query_id": "query-0001",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0002",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0003",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0004",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0005",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0006",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0007",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.85
+  },
+  {
+    "query_id": "query-0008",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 0.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0009",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0010",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0011",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0012",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0013",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0014",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0015",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.3
+  },
+  {
+    "query_id": "query-0016",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0017",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.3
+  },
+  {
+    "query_id": "query-0018",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.33,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0019",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0020",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0021",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0022",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0023",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0024",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.85
+  },
+  {
+    "query_id": "query-0025",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 0.5,
+    "Answer_Relevance": 0.4
+  },
+  {
+    "query_id": "query-0026",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0027",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.33,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0028",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0029",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0030",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0031",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0032",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0033",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0034",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0035",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0036",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0037",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0038",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0039",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0040",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0041",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0042",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0043",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0044",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0045",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0046",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0047",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.33,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.5
+  },
+  {
+    "query_id": "query-0048",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 0.5,
+    "Answer_Relevance": 0.4
+  },
+  {
+    "query_id": "query-0049",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.4
+  },
+  {
+    "query_id": "query-0050",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0051",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0052",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0053",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.3
+  },
+  {
+    "query_id": "query-0054",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0055",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0056",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0057",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0058",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0059",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0060",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0061",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0062",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0063",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0064",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0065",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0066",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0067",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0068",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0069",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0070",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0071",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0072",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0073",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0074",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0075",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.4
+  },
+  {
+    "query_id": "query-0076",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.6
+  },
+  {
+    "query_id": "query-0077",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0078",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0079",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.5
+  },
+  {
+    "query_id": "query-0080",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0081",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 0.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0082",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0083",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0084",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0085",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0086",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0087",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.33,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0088",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0089",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.33,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0090",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0091",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0092",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0093",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0094",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0095",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0096",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0097",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.4
+  },
+  {
+    "query_id": "query-0098",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0099",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0100",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.85
+  },
+  {
+    "query_id": "query-0101",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0102",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0103",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.75,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0104",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.85
+  },
+  {
+    "query_id": "query-0105",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.6,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.7
+  },
+  {
+    "query_id": "query-0106",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0107",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0108",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.75
+  },
+  {
+    "query_id": "query-0109",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0110",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.83,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0111",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.6
+  },
+  {
+    "query_id": "query-0112",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0113",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.3
+  },
+  {
+    "query_id": "query-0114",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0115",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0116",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.5
+  },
+  {
+    "query_id": "query-0117",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0118",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 0.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0119",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0120",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0121",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.85
+  },
+  {
+    "query_id": "query-0122",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0123",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0124",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0125",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0126",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0127",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0128",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0129",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0130",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0131",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0132",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0133",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0134",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0135",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0136",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  },
+  {
+    "query_id": "query-0137",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.6
+  },
+  {
+    "query_id": "query-0138",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0139",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0140",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 0.0,
+    "Answer_Relevance": 0.0
+  },
+  {
+    "query_id": "query-0141",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 1.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0142",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.9
+  },
+  {
+    "query_id": "query-0143",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0144",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.67,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0145",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.85,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0146",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.8
+  },
+  {
+    "query_id": "query-0147",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.0,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.2
+  },
+  {
+    "query_id": "query-0148",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.5,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0149",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 1.0
+  },
+  {
+    "query_id": "query-0150",
+    "pipeline": "P3",
+    "HitRate@3": 1.0,
+    "MRR@3": 1.0,
+    "Context_Precision": 0.8,
+    "Faithfulness": 1.0,
+    "Answer_Relevance": 0.95
+  }
+]

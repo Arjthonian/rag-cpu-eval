@@ -1,0 +1,17 @@
+.env
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+.env.*
+!.env.example
+
+# Local Python and editor state
+*.pyo
+*.pyd
+.pytest_cache/
+.vscode/
+
+# Recreate dataset files with src/prepare_dataset.py.
+data/processed/
